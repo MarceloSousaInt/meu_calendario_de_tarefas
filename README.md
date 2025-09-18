@@ -1,16 +1,43 @@
-# meu_calendario_de_tarefas
+# 📅 Calendário de Tarefas
 
-A new Flutter project.
+Um aplicativo em **Flutter** para gerenciar tarefas de forma prática e organizada.  
+O projeto inclui autenticação, interface moderna e um calendário integrado para acompanhar seus compromissos.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Tecnologias Utilizadas
+- [Flutter](https://flutter.dev/)  
+- [Dart](https://dart.dev/)  
+- [Intl](https://pub.dev/packages/intl) (formatação de datas)  
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🎨 Funcionalidades
+✅ Autenticação de usuário (tela de login)  
+✅ Cadastro e gerenciamento de tarefas  
+✅ Exibição em formato de calendário  
+✅ Interface com **tema azul dark** moderno  
+✅ Botões e inputs estilizados  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🖼️ Preview
+> *(Adicione prints da aplicação aqui quando possível)*  
+Exemplo:  
+
+| Tela de Login | Tela do Calendário |
+|---------------|--------------------|
+| ![Login](prints/login.png) | ![Calendário](prints/calendar.png) |
+
+---
+
+## ⚙️ Como executar o projeto
+Clone o repositório e entre na pasta do projeto:
+
+```bash
+git clone https://github.com/SEU_USUARIO/meu_calendario_de_tarefas.git
+cd meu_calendario_de_tarefas
+
+
+
+
